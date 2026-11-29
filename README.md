@@ -4,6 +4,10 @@
 
 O portal é uma porta visual de atalhos com estética de desktop nostálgico. A página inicial agrupa destinos de nostalgia, redes sociais, música, TV e jogos. Os ícones abrem os destinos em uma nova guia.
 
+## IA e projetos públicos
+
+Conheça as quatro arquiteturas públicas de IA e receba uma recomendação de módulos baseada no contexto que sua própria IA já conhece: [Bootstrap de Configuração Personalizada de IA](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md).
+
 ## Como as peças se encaixam
 
 ```mermaid
